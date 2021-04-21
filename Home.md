@@ -1,3 +1,3 @@
 Testing wiki
 
-Link to [[Other page]]
+Link to [[foo bar|Other page]]
